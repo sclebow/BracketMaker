@@ -1024,261 +1024,516 @@
 <line x1="1188" y1="2825.00" x2="1310" y2="2825.00" />
 </g>
 <g>
-<text x="20" y="24" fill="#111" font-family="Arial, sans-serif" font-size="11">Indiana</text>
-<text x="20" y="46" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="68" fill="#111" font-family="Arial, sans-serif" font-size="11">Sam Houston State</text>
-<text x="20" y="90" fill="#111" font-family="Arial, sans-serif" font-size="11">Oregon State</text>
-<text x="20" y="112" fill="#111" font-family="Arial, sans-serif" font-size="11">South Carolina</text>
-<text x="20" y="134" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="156" fill="#111" font-family="Arial, sans-serif" font-size="11">UTSA</text>
-<text x="20" y="178" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="200" fill="#111" font-family="Arial, sans-serif" font-size="11">Old Dominion</text>
-<text x="20" y="222" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="244" fill="#111" font-family="Arial, sans-serif" font-size="11">Virginia Tech</text>
-<text x="20" y="266" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="288" fill="#111" font-family="Arial, sans-serif" font-size="11">Tennessee</text>
-<text x="20" y="310" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="332" fill="#111" font-family="Arial, sans-serif" font-size="11">Coastal Carolina</text>
-<text x="20" y="354" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="376" fill="#111" font-family="Arial, sans-serif" font-size="11">Michigan</text>
-<text x="20" y="398" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="420" fill="#111" font-family="Arial, sans-serif" font-size="11">Appalachian State</text>
-<text x="20" y="442" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="464" fill="#111" font-family="Arial, sans-serif" font-size="11">Kansas State</text>
-<text x="20" y="486" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="508" fill="#111" font-family="Arial, sans-serif" font-size="11">Kansas</text>
-<text x="20" y="530" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="552" fill="#111" font-family="Arial, sans-serif" font-size="11">Iowa</text>
-<text x="20" y="574" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="596" fill="#111" font-family="Arial, sans-serif" font-size="11">Eastern Michigan</text>
-<text x="20" y="618" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="640" fill="#111" font-family="Arial, sans-serif" font-size="11">South Florida</text>
-<text x="20" y="662" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="684" fill="#111" font-family="Arial, sans-serif" font-size="11">FIU</text>
-<text x="20" y="706" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="728" fill="#111" font-family="Arial, sans-serif" font-size="11">Texas</text>
-<text x="20" y="750" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="772" fill="#111" font-family="Arial, sans-serif" font-size="11">Nevada</text>
-<text x="20" y="794" fill="#111" font-family="Arial, sans-serif" font-size="11">UMass</text>
-<text x="20" y="816" fill="#111" font-family="Arial, sans-serif" font-size="11">Jacksonville State</text>
-<text x="20" y="838" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="860" fill="#111" font-family="Arial, sans-serif" font-size="11">Washington State</text>
-<text x="20" y="882" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="904" fill="#111" font-family="Arial, sans-serif" font-size="11">Illinois</text>
-<text x="20" y="926" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="948" fill="#111" font-family="Arial, sans-serif" font-size="11">Akron</text>
-<text x="20" y="970" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="992" fill="#111" font-family="Arial, sans-serif" font-size="11">Arizona</text>
-<text x="20" y="1014" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1036" fill="#111" font-family="Arial, sans-serif" font-size="11">West Virginia</text>
-<text x="20" y="1058" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1080" fill="#111" font-family="Arial, sans-serif" font-size="11">Alabama</text>
-<text x="20" y="1102" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1124" fill="#111" font-family="Arial, sans-serif" font-size="11">Wyoming</text>
-<text x="20" y="1146" fill="#111" font-family="Arial, sans-serif" font-size="11">Sacramento State</text>
-<text x="20" y="1168" fill="#111" font-family="Arial, sans-serif" font-size="11">Fresno State</text>
-<text x="20" y="1190" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1212" fill="#111" font-family="Arial, sans-serif" font-size="11">Texas State</text>
-<text x="20" y="1234" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1256" fill="#111" font-family="Arial, sans-serif" font-size="11">North Texas</text>
-<text x="20" y="1278" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1300" fill="#111" font-family="Arial, sans-serif" font-size="11">Air Force</text>
-<text x="20" y="1322" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1344" fill="#111" font-family="Arial, sans-serif" font-size="11">Missouri</text>
-<text x="20" y="1366" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1388" fill="#111" font-family="Arial, sans-serif" font-size="11">North Carolina</text>
-<text x="20" y="1410" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1432" fill="#111" font-family="Arial, sans-serif" font-size="11">Ole Miss</text>
-<text x="20" y="1454" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1476" fill="#111" font-family="Arial, sans-serif" font-size="11">Middle Tennessee</text>
-<text x="20" y="1498" fill="#111" font-family="Arial, sans-serif" font-size="11">Charlotte</text>
-<text x="20" y="1520" fill="#111" font-family="Arial, sans-serif" font-size="11">Florida</text>
-<text x="20" y="1542" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1564" fill="#111" font-family="Arial, sans-serif" font-size="11">Arkansas State</text>
-<text x="20" y="1586" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1608" fill="#111" font-family="Arial, sans-serif" font-size="11">Washington</text>
-<text x="20" y="1630" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1652" fill="#111" font-family="Arial, sans-serif" font-size="11">Stanford</text>
-<text x="20" y="1674" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1696" fill="#111" font-family="Arial, sans-serif" font-size="11">Arizona State</text>
-<text x="20" y="1718" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1740" fill="#111" font-family="Arial, sans-serif" font-size="11">Mississippi State</text>
-<text x="20" y="1762" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1784" fill="#111" font-family="Arial, sans-serif" font-size="11">Texas A&amp;M</text>
-<text x="20" y="1806" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1828" fill="#111" font-family="Arial, sans-serif" font-size="11">Liberty</text>
-<text x="20" y="1850" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1872" fill="#111" font-family="Arial, sans-serif" font-size="11">Pittsburgh</text>
-<text x="20" y="1894" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1916" fill="#111" font-family="Arial, sans-serif" font-size="11">Troy</text>
-<text x="20" y="1938" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="1960" fill="#111" font-family="Arial, sans-serif" font-size="11">SMU</text>
-<text x="20" y="1982" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2004" fill="#111" font-family="Arial, sans-serif" font-size="11">Arkansas</text>
-<text x="20" y="2026" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2048" fill="#111" font-family="Arial, sans-serif" font-size="11">Minnesota</text>
-<text x="20" y="2070" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2092" fill="#111" font-family="Arial, sans-serif" font-size="11">Baylor</text>
-<text x="20" y="2114" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2136" fill="#111" font-family="Arial, sans-serif" font-size="11">Miami (FL)</text>
-<text x="20" y="2158" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2180" fill="#111" font-family="Arial, sans-serif" font-size="11">San Jose State</text>
-<text x="20" y="2202" fill="#111" font-family="Arial, sans-serif" font-size="11">Oklahoma State</text>
-<text x="20" y="2224" fill="#111" font-family="Arial, sans-serif" font-size="11">Auburn</text>
-<text x="20" y="2246" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2268" fill="#111" font-family="Arial, sans-serif" font-size="11">Georgia Southern</text>
-<text x="20" y="2290" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2312" fill="#111" font-family="Arial, sans-serif" font-size="11">Louisville</text>
-<text x="20" y="2334" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2356" fill="#111" font-family="Arial, sans-serif" font-size="11">UCLA</text>
-<text x="20" y="2378" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2400" fill="#111" font-family="Arial, sans-serif" font-size="11">Clemson</text>
-<text x="20" y="2422" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2444" fill="#111" font-family="Arial, sans-serif" font-size="11">Southern Miss</text>
-<text x="20" y="2466" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2488" fill="#111" font-family="Arial, sans-serif" font-size="11">Utah</text>
-<text x="20" y="2510" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2532" fill="#111" font-family="Arial, sans-serif" font-size="11">Tulsa</text>
-<text x="20" y="2554" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2576" fill="#111" font-family="Arial, sans-serif" font-size="11">UNLV</text>
-<text x="20" y="2598" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2620" fill="#111" font-family="Arial, sans-serif" font-size="11">Kentucky</text>
-<text x="20" y="2642" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2664" fill="#111" font-family="Arial, sans-serif" font-size="11">Vanderbilt</text>
-<text x="20" y="2686" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2708" fill="#111" font-family="Arial, sans-serif" font-size="11">South Alabama</text>
-<text x="20" y="2730" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2752" fill="#111" font-family="Arial, sans-serif" font-size="11">Ohio</text>
-<text x="20" y="2774" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2796" fill="#111" font-family="Arial, sans-serif" font-size="11">Louisiana</text>
-<text x="20" y="2818" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2840" fill="#111" font-family="Arial, sans-serif" font-size="11">Oregon</text>
-<text x="20" y="2862" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2884" fill="#111" font-family="Arial, sans-serif" font-size="11">Purdue</text>
-<text x="20" y="2906" fill="#111" font-family="Arial, sans-serif" font-size="11">Colorado State</text>
-<text x="20" y="2928" fill="#111" font-family="Arial, sans-serif" font-size="11">Army</text>
-<text x="20" y="2950" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="2972" fill="#111" font-family="Arial, sans-serif" font-size="11">Toledo</text>
-<text x="20" y="2994" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3016" fill="#111" font-family="Arial, sans-serif" font-size="11">Iowa State</text>
-<text x="20" y="3038" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3060" fill="#111" font-family="Arial, sans-serif" font-size="11">Marshall</text>
-<text x="20" y="3082" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3104" fill="#111" font-family="Arial, sans-serif" font-size="11">Western Michigan</text>
-<text x="20" y="3126" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3148" fill="#111" font-family="Arial, sans-serif" font-size="11">Utah State</text>
-<text x="20" y="3170" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3192" fill="#111" font-family="Arial, sans-serif" font-size="11">James Madison</text>
-<text x="20" y="3214" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3236" fill="#111" font-family="Arial, sans-serif" font-size="11">UAB</text>
-<text x="20" y="3258" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3280" fill="#111" font-family="Arial, sans-serif" font-size="11">Kennesaw State</text>
-<text x="20" y="3302" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3324" fill="#111" font-family="Arial, sans-serif" font-size="11">Florida State</text>
-<text x="20" y="3346" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3368" fill="#111" font-family="Arial, sans-serif" font-size="11">Navy</text>
-<text x="20" y="3390" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3412" fill="#111" font-family="Arial, sans-serif" font-size="11">Syracuse</text>
-<text x="20" y="3434" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3456" fill="#111" font-family="Arial, sans-serif" font-size="11">Wake Forest</text>
-<text x="20" y="3478" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3500" fill="#111" font-family="Arial, sans-serif" font-size="11">Miami (OH)</text>
-<text x="20" y="3522" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3544" fill="#111" font-family="Arial, sans-serif" font-size="11">Ohio State</text>
-<text x="20" y="3566" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3588" fill="#111" font-family="Arial, sans-serif" font-size="11">Bowling Green</text>
-<text x="20" y="3610" fill="#111" font-family="Arial, sans-serif" font-size="11">Georgia State</text>
-<text x="20" y="3632" fill="#111" font-family="Arial, sans-serif" font-size="11">Nebraska</text>
-<text x="20" y="3654" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3676" fill="#111" font-family="Arial, sans-serif" font-size="11">Louisiana Tech</text>
-<text x="20" y="3698" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3720" fill="#111" font-family="Arial, sans-serif" font-size="11">Duke</text>
-<text x="20" y="3742" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3764" fill="#111" font-family="Arial, sans-serif" font-size="11">Kent State</text>
-<text x="20" y="3786" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3808" fill="#111" font-family="Arial, sans-serif" font-size="11">LSU</text>
-<text x="20" y="3830" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3852" fill="#111" font-family="Arial, sans-serif" font-size="11">Central Michigan</text>
-<text x="20" y="3874" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3896" fill="#111" font-family="Arial, sans-serif" font-size="11">Texas Tech</text>
-<text x="20" y="3918" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="3940" fill="#111" font-family="Arial, sans-serif" font-size="11">Ball State</text>
-<text x="20" y="3962" fill="#111" font-family="Arial, sans-serif" font-size="11">Tarleton State</text>
-<text x="20" y="3984" fill="#111" font-family="Arial, sans-serif" font-size="11">Hawaii</text>
-<text x="20" y="4006" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4028" fill="#111" font-family="Arial, sans-serif" font-size="11">Cincinnati</text>
-<text x="20" y="4050" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4072" fill="#111" font-family="Arial, sans-serif" font-size="11">Tulane</text>
-<text x="20" y="4094" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4116" fill="#111" font-family="Arial, sans-serif" font-size="11">Buffalo</text>
-<text x="20" y="4138" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4160" fill="#111" font-family="Arial, sans-serif" font-size="11">North Carolina State</text>
-<text x="20" y="4182" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4204" fill="#111" font-family="Arial, sans-serif" font-size="11">Rutgers</text>
-<text x="20" y="4226" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4248" fill="#111" font-family="Arial, sans-serif" font-size="11">Georgia</text>
-<text x="20" y="4270" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4292" fill="#111" font-family="Arial, sans-serif" font-size="11">Northern Illinois</text>
-<text x="20" y="4314" fill="#111" font-family="Arial, sans-serif" font-size="11">ULM</text>
-<text x="20" y="4336" fill="#111" font-family="Arial, sans-serif" font-size="11">San Diego State</text>
-<text x="20" y="4358" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4380" fill="#111" font-family="Arial, sans-serif" font-size="11">Northwestern</text>
-<text x="20" y="4402" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4424" fill="#111" font-family="Arial, sans-serif" font-size="11">Penn State</text>
-<text x="20" y="4446" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4468" fill="#111" font-family="Arial, sans-serif" font-size="11">Colorado</text>
-<text x="20" y="4490" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4512" fill="#111" font-family="Arial, sans-serif" font-size="11">Georgia Tech</text>
-<text x="20" y="4534" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4556" fill="#111" font-family="Arial, sans-serif" font-size="11">Michigan State</text>
-<text x="20" y="4578" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4600" fill="#111" font-family="Arial, sans-serif" font-size="11">BYU</text>
-<text x="20" y="4622" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4644" fill="#111" font-family="Arial, sans-serif" font-size="11">FAU</text>
-<text x="20" y="4666" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4688" fill="#111" font-family="Arial, sans-serif" font-size="11">New Mexico</text>
-<text x="20" y="4710" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4732" fill="#111" font-family="Arial, sans-serif" font-size="11">Wisconsin</text>
-<text x="20" y="4754" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4776" fill="#111" font-family="Arial, sans-serif" font-size="11">USC</text>
-<text x="20" y="4798" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4820" fill="#111" font-family="Arial, sans-serif" font-size="11">Maryland</text>
-<text x="20" y="4842" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4864" fill="#111" font-family="Arial, sans-serif" font-size="11">Boise State</text>
-<text x="20" y="4886" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4908" fill="#111" font-family="Arial, sans-serif" font-size="11">Delaware</text>
-<text x="20" y="4930" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4952" fill="#111" font-family="Arial, sans-serif" font-size="11">Notre Dame</text>
-<text x="20" y="4974" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="4996" fill="#111" font-family="Arial, sans-serif" font-size="11">New Mexico State</text>
-<text x="20" y="5018" fill="#111" font-family="Arial, sans-serif" font-size="11">UTEP</text>
-<text x="20" y="5040" fill="#111" font-family="Arial, sans-serif" font-size="11">Western Kentucky</text>
-<text x="20" y="5062" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="5084" fill="#111" font-family="Arial, sans-serif" font-size="11">Memphis</text>
-<text x="20" y="5106" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="5128" fill="#111" font-family="Arial, sans-serif" font-size="11">Virginia</text>
-<text x="20" y="5150" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="5172" fill="#111" font-family="Arial, sans-serif" font-size="11">Temple</text>
-<text x="20" y="5194" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="5216" fill="#111" font-family="Arial, sans-serif" font-size="11">Houston</text>
-<text x="20" y="5238" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="5260" fill="#111" font-family="Arial, sans-serif" font-size="11">UCF</text>
-<text x="20" y="5282" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="5304" fill="#111" font-family="Arial, sans-serif" font-size="11">Oklahoma</text>
-<text x="20" y="5326" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="5348" fill="#111" font-family="Arial, sans-serif" font-size="11">Boston College</text>
-<text x="20" y="5370" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="5392" fill="#111" font-family="Arial, sans-serif" font-size="11">Connecticut</text>
-<text x="20" y="5414" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="5436" fill="#111" font-family="Arial, sans-serif" font-size="11">California</text>
-<text x="20" y="5458" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="5480" fill="#111" font-family="Arial, sans-serif" font-size="11">TCU</text>
-<text x="20" y="5502" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="5524" fill="#111" font-family="Arial, sans-serif" font-size="11">Rice</text>
-<text x="20" y="5546" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="5568" fill="#111" font-family="Arial, sans-serif" font-size="11">East Carolina</text>
-<text x="20" y="5590" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
-<text x="20" y="5612" fill="#111" font-family="Arial, sans-serif" font-size="11">Missouri State</text>
-<text x="20" y="5634" fill="#111" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="24.00" fill="#970310" font-family="Arial, sans-serif" font-size="11">Indiana</text>
+<text x="20" y="46.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="68.00" fill="#F56423" font-family="Arial, sans-serif" font-size="11">Sam Houston State</text>
+<text x="20" y="90.00" fill="#DC4405" font-family="Arial, sans-serif" font-size="11">Oregon State</text>
+<text x="20" y="112.00" fill="#73000A" font-family="Arial, sans-serif" font-size="11">South Carolina</text>
+<text x="20" y="134.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="156.00" fill="#0C2340" font-family="Arial, sans-serif" font-size="11">UTSA</text>
+<text x="20" y="178.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="200.00" fill="#003768" font-family="Arial, sans-serif" font-size="11">Old Dominion</text>
+<text x="20" y="222.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="244.00" fill="#6A2C3E" font-family="Arial, sans-serif" font-size="11">Virginia Tech</text>
+<text x="20" y="266.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="288.00" fill="#FF8200" font-family="Arial, sans-serif" font-size="11">Tennessee</text>
+<text x="20" y="310.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="332.00" fill="#006F71" font-family="Arial, sans-serif" font-size="11">Coastal Carolina</text>
+<text x="20" y="354.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="376.00" fill="#00274C" font-family="Arial, sans-serif" font-size="11">Michigan</text>
+<text x="20" y="398.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="420.00" fill="#000000" font-family="Arial, sans-serif" font-size="11">Appalachian State</text>
+<text x="20" y="442.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="464.00" fill="#330A57" font-family="Arial, sans-serif" font-size="11">Kansas State</text>
+<text x="20" y="486.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="508.00" fill="#0051BA" font-family="Arial, sans-serif" font-size="11">Kansas</text>
+<text x="20" y="530.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="552.00" fill="#231F20" font-family="Arial, sans-serif" font-size="11">Iowa</text>
+<text x="20" y="574.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="596.00" fill="#006938" font-family="Arial, sans-serif" font-size="11">Eastern Michigan</text>
+<text x="20" y="618.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="640.00" fill="#000000" font-family="Arial, sans-serif" font-size="11">South Florida</text>
+<text x="20" y="662.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="684.00" fill="#091F3F" font-family="Arial, sans-serif" font-size="11">FIU</text>
+<text x="20" y="706.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="728.00" fill="#AF5C37" font-family="Arial, sans-serif" font-size="11">Texas</text>
+<text x="20" y="750.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="772.00" fill="#041E42" font-family="Arial, sans-serif" font-size="11">Nevada</text>
+<text x="20" y="794.00" fill="#881C1C" font-family="Arial, sans-serif" font-size="11">UMass</text>
+<text x="20" y="816.00" fill="#CC0000" font-family="Arial, sans-serif" font-size="11">Jacksonville State</text>
+<text x="20" y="838.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="860.00" fill="#A60F2D" font-family="Arial, sans-serif" font-size="11">Washington State</text>
+<text x="20" y="882.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="904.00" fill="#FF5F05" font-family="Arial, sans-serif" font-size="11">Illinois</text>
+<text x="20" y="926.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="948.00" fill="#041E42" font-family="Arial, sans-serif" font-size="11">Akron</text>
+<text x="20" y="970.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="992.00" fill="#CC0033" font-family="Arial, sans-serif" font-size="11">Arizona</text>
+<text x="20" y="1014.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1036.00" fill="#EAAA00" font-family="Arial, sans-serif" font-size="11">West Virginia</text>
+<text x="20" y="1058.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1080.00" fill="#9E1B32" font-family="Arial, sans-serif" font-size="11">Alabama</text>
+<text x="20" y="1102.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1124.00" fill="#492F24" font-family="Arial, sans-serif" font-size="11">Wyoming</text>
+<text x="20" y="1146.00" fill="#111111" font-family="Arial, sans-serif" font-size="11">Sacramento State</text>
+<text x="20" y="1168.00" fill="#B1102B" font-family="Arial, sans-serif" font-size="11">Fresno State</text>
+<text x="20" y="1190.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1212.00" fill="#501214" font-family="Arial, sans-serif" font-size="11">Texas State</text>
+<text x="20" y="1234.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1256.00" fill="#068F33" font-family="Arial, sans-serif" font-size="11">North Texas</text>
+<text x="20" y="1278.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1300.00" fill="#003594" font-family="Arial, sans-serif" font-size="11">Air Force</text>
+<text x="20" y="1322.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1344.00" fill="#F1B82D" font-family="Arial, sans-serif" font-size="11">Missouri</text>
+<text x="20" y="1366.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1388.00" fill="#7BAFD4" font-family="Arial, sans-serif" font-size="11">North Carolina</text>
+<text x="20" y="1410.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1432.00" fill="#13294B" font-family="Arial, sans-serif" font-size="11">Ole Miss</text>
+<text x="20" y="1454.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1476.00" fill="#036EB7" font-family="Arial, sans-serif" font-size="11">Middle Tennessee</text>
+<text x="20" y="1498.00" fill="#005035" font-family="Arial, sans-serif" font-size="11">Charlotte</text>
+<text x="20" y="1520.00" fill="#0021A5" font-family="Arial, sans-serif" font-size="11">Florida</text>
+<text x="20" y="1542.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1564.00" fill="#CC092F" font-family="Arial, sans-serif" font-size="11">Arkansas State</text>
+<text x="20" y="1586.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1608.00" fill="#33006F" font-family="Arial, sans-serif" font-size="11">Washington</text>
+<text x="20" y="1630.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1652.00" fill="#8C1515" font-family="Arial, sans-serif" font-size="11">Stanford</text>
+<text x="20" y="1674.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1696.00" fill="#FFC627" font-family="Arial, sans-serif" font-size="11">Arizona State</text>
+<text x="20" y="1718.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1740.00" fill="#5D1725" font-family="Arial, sans-serif" font-size="11">Mississippi State</text>
+<text x="20" y="1762.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1784.00" fill="#500000" font-family="Arial, sans-serif" font-size="11">Texas A&amp;M</text>
+<text x="20" y="1806.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1828.00" fill="#0A254E" font-family="Arial, sans-serif" font-size="11">Liberty</text>
+<text x="20" y="1850.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1872.00" fill="#003594" font-family="Arial, sans-serif" font-size="11">Pittsburgh</text>
+<text x="20" y="1894.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1916.00" fill="#862633" font-family="Arial, sans-serif" font-size="11">Troy</text>
+<text x="20" y="1938.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="1960.00" fill="#A80000" font-family="Arial, sans-serif" font-size="11">SMU</text>
+<text x="20" y="1982.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2004.00" fill="#A32136" font-family="Arial, sans-serif" font-size="11">Arkansas</text>
+<text x="20" y="2026.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2048.00" fill="#5E0A2F" font-family="Arial, sans-serif" font-size="11">Minnesota</text>
+<text x="20" y="2070.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2092.00" fill="#154734" font-family="Arial, sans-serif" font-size="11">Baylor</text>
+<text x="20" y="2114.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2136.00" fill="#F47423" font-family="Arial, sans-serif" font-size="11">Miami (FL)</text>
+<text x="20" y="2158.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2180.00" fill="#111111" font-family="Arial, sans-serif" font-size="11">San Jose State</text>
+<text x="20" y="2202.00" fill="#FE5C00" font-family="Arial, sans-serif" font-size="11">Oklahoma State</text>
+<text x="20" y="2224.00" fill="#002B5C" font-family="Arial, sans-serif" font-size="11">Auburn</text>
+<text x="20" y="2246.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2268.00" fill="#041E42" font-family="Arial, sans-serif" font-size="11">Georgia Southern</text>
+<text x="20" y="2290.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2312.00" fill="#C9001F" font-family="Arial, sans-serif" font-size="11">Louisville</text>
+<text x="20" y="2334.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2356.00" fill="#2774AE" font-family="Arial, sans-serif" font-size="11">UCLA</text>
+<text x="20" y="2378.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2400.00" fill="#F56600" font-family="Arial, sans-serif" font-size="11">Clemson</text>
+<text x="20" y="2422.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2444.00" fill="#FFC72C" font-family="Arial, sans-serif" font-size="11">Southern Miss</text>
+<text x="20" y="2466.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2488.00" fill="#BE0000" font-family="Arial, sans-serif" font-size="11">Utah</text>
+<text x="20" y="2510.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2532.00" fill="#003595" font-family="Arial, sans-serif" font-size="11">Tulsa</text>
+<text x="20" y="2554.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2576.00" fill="#CF0A2C" font-family="Arial, sans-serif" font-size="11">UNLV</text>
+<text x="20" y="2598.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2620.00" fill="#0033A0" font-family="Arial, sans-serif" font-size="11">Kentucky</text>
+<text x="20" y="2642.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2664.00" fill="#000000" font-family="Arial, sans-serif" font-size="11">Vanderbilt</text>
+<text x="20" y="2686.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2708.00" fill="#00205B" font-family="Arial, sans-serif" font-size="11">South Alabama</text>
+<text x="20" y="2730.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2752.00" fill="#154734" font-family="Arial, sans-serif" font-size="11">Ohio</text>
+<text x="20" y="2774.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2796.00" fill="#CE181E" font-family="Arial, sans-serif" font-size="11">Louisiana</text>
+<text x="20" y="2818.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2840.00" fill="#00934B" font-family="Arial, sans-serif" font-size="11">Oregon</text>
+<text x="20" y="2862.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2884.00" fill="#CEB888" font-family="Arial, sans-serif" font-size="11">Purdue</text>
+<text x="20" y="2906.00" fill="#004C23" font-family="Arial, sans-serif" font-size="11">Colorado State</text>
+<text x="20" y="2928.00" fill="#000000" font-family="Arial, sans-serif" font-size="11">Army</text>
+<text x="20" y="2950.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="2972.00" fill="#0B2240" font-family="Arial, sans-serif" font-size="11">Toledo</text>
+<text x="20" y="2994.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3016.00" fill="#AE192D" font-family="Arial, sans-serif" font-size="11">Iowa State</text>
+<text x="20" y="3038.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3060.00" fill="#00B140" font-family="Arial, sans-serif" font-size="11">Marshall</text>
+<text x="20" y="3082.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3104.00" fill="#111111" font-family="Arial, sans-serif" font-size="11">Western Michigan</text>
+<text x="20" y="3126.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3148.00" fill="#0F2439" font-family="Arial, sans-serif" font-size="11">Utah State</text>
+<text x="20" y="3170.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3192.00" fill="#450084" font-family="Arial, sans-serif" font-size="11">James Madison</text>
+<text x="20" y="3214.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3236.00" fill="#1A5632" font-family="Arial, sans-serif" font-size="11">UAB</text>
+<text x="20" y="3258.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3280.00" fill="#FDBB30" font-family="Arial, sans-serif" font-size="11">Kennesaw State</text>
+<text x="20" y="3302.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3324.00" fill="#782F40" font-family="Arial, sans-serif" font-size="11">Florida State</text>
+<text x="20" y="3346.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3368.00" fill="#00225B" font-family="Arial, sans-serif" font-size="11">Navy</text>
+<text x="20" y="3390.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3412.00" fill="#000E54" font-family="Arial, sans-serif" font-size="11">Syracuse</text>
+<text x="20" y="3434.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3456.00" fill="#CEB888" font-family="Arial, sans-serif" font-size="11">Wake Forest</text>
+<text x="20" y="3478.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3500.00" fill="#C41230" font-family="Arial, sans-serif" font-size="11">Miami (OH)</text>
+<text x="20" y="3522.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3544.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">Ohio State</text>
+<text x="20" y="3566.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3588.00" fill="#FD5000" font-family="Arial, sans-serif" font-size="11">Bowling Green</text>
+<text x="20" y="3610.00" fill="#0039A6" font-family="Arial, sans-serif" font-size="11">Georgia State</text>
+<text x="20" y="3632.00" fill="#E31937" font-family="Arial, sans-serif" font-size="11">Nebraska</text>
+<text x="20" y="3654.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3676.00" fill="#003087" font-family="Arial, sans-serif" font-size="11">Louisiana Tech</text>
+<text x="20" y="3698.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3720.00" fill="#00539B" font-family="Arial, sans-serif" font-size="11">Duke</text>
+<text x="20" y="3742.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3764.00" fill="#002664" font-family="Arial, sans-serif" font-size="11">Kent State</text>
+<text x="20" y="3786.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3808.00" fill="#461D76" font-family="Arial, sans-serif" font-size="11">LSU</text>
+<text x="20" y="3830.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3852.00" fill="#4C0027" font-family="Arial, sans-serif" font-size="11">Central Michigan</text>
+<text x="20" y="3874.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3896.00" fill="#DA291C" font-family="Arial, sans-serif" font-size="11">Texas Tech</text>
+<text x="20" y="3918.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="3940.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">Ball State</text>
+<text x="20" y="3962.00" fill="#111111" font-family="Arial, sans-serif" font-size="11">Tarleton State</text>
+<text x="20" y="3984.00" fill="#005737" font-family="Arial, sans-serif" font-size="11">Hawaii</text>
+<text x="20" y="4006.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4028.00" fill="#000000" font-family="Arial, sans-serif" font-size="11">Cincinnati</text>
+<text x="20" y="4050.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4072.00" fill="#006747" font-family="Arial, sans-serif" font-size="11">Tulane</text>
+<text x="20" y="4094.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4116.00" fill="#005BBB" font-family="Arial, sans-serif" font-size="11">Buffalo</text>
+<text x="20" y="4138.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4160.00" fill="#CC0000" font-family="Arial, sans-serif" font-size="11">North Carolina State</text>
+<text x="20" y="4182.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4204.00" fill="#CE0E2D" font-family="Arial, sans-serif" font-size="11">Rutgers</text>
+<text x="20" y="4226.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4248.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">Georgia</text>
+<text x="20" y="4270.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4292.00" fill="#C8102E" font-family="Arial, sans-serif" font-size="11">Northern Illinois</text>
+<text x="20" y="4314.00" fill="#840029" font-family="Arial, sans-serif" font-size="11">ULM</text>
+<text x="20" y="4336.00" fill="#A6192E" font-family="Arial, sans-serif" font-size="11">San Diego State</text>
+<text x="20" y="4358.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4380.00" fill="#492F92" font-family="Arial, sans-serif" font-size="11">Northwestern</text>
+<text x="20" y="4402.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4424.00" fill="#061440" font-family="Arial, sans-serif" font-size="11">Penn State</text>
+<text x="20" y="4446.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4468.00" fill="#CFB87C" font-family="Arial, sans-serif" font-size="11">Colorado</text>
+<text x="20" y="4490.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4512.00" fill="#B3A369" font-family="Arial, sans-serif" font-size="11">Georgia Tech</text>
+<text x="20" y="4534.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4556.00" fill="#173F35" font-family="Arial, sans-serif" font-size="11">Michigan State</text>
+<text x="20" y="4578.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4600.00" fill="#0047BA" font-family="Arial, sans-serif" font-size="11">BYU</text>
+<text x="20" y="4622.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4644.00" fill="#003366" font-family="Arial, sans-serif" font-size="11">FAU</text>
+<text x="20" y="4666.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4688.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">New Mexico</text>
+<text x="20" y="4710.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4732.00" fill="#A00000" font-family="Arial, sans-serif" font-size="11">Wisconsin</text>
+<text x="20" y="4754.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4776.00" fill="#9D2235" font-family="Arial, sans-serif" font-size="11">USC</text>
+<text x="20" y="4798.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4820.00" fill="#CE1126" font-family="Arial, sans-serif" font-size="11">Maryland</text>
+<text x="20" y="4842.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4864.00" fill="#0033A0" font-family="Arial, sans-serif" font-size="11">Boise State</text>
+<text x="20" y="4886.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4908.00" fill="#00539F" font-family="Arial, sans-serif" font-size="11">Delaware</text>
+<text x="20" y="4930.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4952.00" fill="#062340" font-family="Arial, sans-serif" font-size="11">Notre Dame</text>
+<text x="20" y="4974.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="4996.00" fill="#7E141B" font-family="Arial, sans-serif" font-size="11">New Mexico State</text>
+<text x="20" y="5018.00" fill="#FF8200" font-family="Arial, sans-serif" font-size="11">UTEP</text>
+<text x="20" y="5040.00" fill="#E13A3E" font-family="Arial, sans-serif" font-size="11">Western Kentucky</text>
+<text x="20" y="5062.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="5084.00" fill="#004991" font-family="Arial, sans-serif" font-size="11">Memphis</text>
+<text x="20" y="5106.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="5128.00" fill="#F84C1E" font-family="Arial, sans-serif" font-size="11">Virginia</text>
+<text x="20" y="5150.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="5172.00" fill="#A41E35" font-family="Arial, sans-serif" font-size="11">Temple</text>
+<text x="20" y="5194.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="5216.00" fill="#C8102E" font-family="Arial, sans-serif" font-size="11">Houston</text>
+<text x="20" y="5238.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="5260.00" fill="#000000" font-family="Arial, sans-serif" font-size="11">UCF</text>
+<text x="20" y="5282.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="5304.00" fill="#990000" font-family="Arial, sans-serif" font-size="11">Oklahoma</text>
+<text x="20" y="5326.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="5348.00" fill="#8C2232" font-family="Arial, sans-serif" font-size="11">Boston College</text>
+<text x="20" y="5370.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="5392.00" fill="#0C2340" font-family="Arial, sans-serif" font-size="11">Connecticut</text>
+<text x="20" y="5414.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="5436.00" fill="#041E42" font-family="Arial, sans-serif" font-size="11">California</text>
+<text x="20" y="5458.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="5480.00" fill="#4D1979" font-family="Arial, sans-serif" font-size="11">TCU</text>
+<text x="20" y="5502.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="5524.00" fill="#00205B" font-family="Arial, sans-serif" font-size="11">Rice</text>
+<text x="20" y="5546.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="5568.00" fill="#582C83" font-family="Arial, sans-serif" font-size="11">East Carolina</text>
+<text x="20" y="5590.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="20" y="5612.00" fill="#5E0009" font-family="Arial, sans-serif" font-size="11">Missouri State</text>
+<text x="20" y="5634.00" fill="#777777" font-family="Arial, sans-serif" font-size="11">BYE</text>
+<text x="336" y="35.00" fill="#970310" font-family="Arial, sans-serif" font-size="11">Indiana</text>
+<text x="336" y="79.00" fill="#F56423" font-family="Arial, sans-serif" font-size="11">Sam Houston State</text>
+<text x="336" y="123.00" fill="#73000A" font-family="Arial, sans-serif" font-size="11">South Carolina</text>
+<text x="336" y="167.00" fill="#0C2340" font-family="Arial, sans-serif" font-size="11">UTSA</text>
+<text x="336" y="211.00" fill="#003768" font-family="Arial, sans-serif" font-size="11">Old Dominion</text>
+<text x="336" y="255.00" fill="#6A2C3E" font-family="Arial, sans-serif" font-size="11">Virginia Tech</text>
+<text x="336" y="299.00" fill="#FF8200" font-family="Arial, sans-serif" font-size="11">Tennessee</text>
+<text x="336" y="343.00" fill="#006F71" font-family="Arial, sans-serif" font-size="11">Coastal Carolina</text>
+<text x="336" y="387.00" fill="#00274C" font-family="Arial, sans-serif" font-size="11">Michigan</text>
+<text x="336" y="431.00" fill="#000000" font-family="Arial, sans-serif" font-size="11">Appalachian State</text>
+<text x="336" y="475.00" fill="#330A57" font-family="Arial, sans-serif" font-size="11">Kansas State</text>
+<text x="336" y="519.00" fill="#0051BA" font-family="Arial, sans-serif" font-size="11">Kansas</text>
+<text x="336" y="563.00" fill="#231F20" font-family="Arial, sans-serif" font-size="11">Iowa</text>
+<text x="336" y="607.00" fill="#006938" font-family="Arial, sans-serif" font-size="11">Eastern Michigan</text>
+<text x="336" y="651.00" fill="#000000" font-family="Arial, sans-serif" font-size="11">South Florida</text>
+<text x="336" y="695.00" fill="#091F3F" font-family="Arial, sans-serif" font-size="11">FIU</text>
+<text x="336" y="739.00" fill="#AF5C37" font-family="Arial, sans-serif" font-size="11">Texas</text>
+<text x="336" y="783.00" fill="#041E42" font-family="Arial, sans-serif" font-size="11">Nevada</text>
+<text x="336" y="827.00" fill="#CC0000" font-family="Arial, sans-serif" font-size="11">Jacksonville State</text>
+<text x="336" y="871.00" fill="#A60F2D" font-family="Arial, sans-serif" font-size="11">Washington State</text>
+<text x="336" y="915.00" fill="#FF5F05" font-family="Arial, sans-serif" font-size="11">Illinois</text>
+<text x="336" y="959.00" fill="#041E42" font-family="Arial, sans-serif" font-size="11">Akron</text>
+<text x="336" y="1003.00" fill="#CC0033" font-family="Arial, sans-serif" font-size="11">Arizona</text>
+<text x="336" y="1047.00" fill="#EAAA00" font-family="Arial, sans-serif" font-size="11">West Virginia</text>
+<text x="336" y="1091.00" fill="#9E1B32" font-family="Arial, sans-serif" font-size="11">Alabama</text>
+<text x="336" y="1135.00" fill="#492F24" font-family="Arial, sans-serif" font-size="11">Wyoming</text>
+<text x="336" y="1179.00" fill="#B1102B" font-family="Arial, sans-serif" font-size="11">Fresno State</text>
+<text x="336" y="1223.00" fill="#501214" font-family="Arial, sans-serif" font-size="11">Texas State</text>
+<text x="336" y="1267.00" fill="#068F33" font-family="Arial, sans-serif" font-size="11">North Texas</text>
+<text x="336" y="1311.00" fill="#003594" font-family="Arial, sans-serif" font-size="11">Air Force</text>
+<text x="336" y="1355.00" fill="#F1B82D" font-family="Arial, sans-serif" font-size="11">Missouri</text>
+<text x="336" y="1399.00" fill="#7BAFD4" font-family="Arial, sans-serif" font-size="11">North Carolina</text>
+<text x="336" y="1443.00" fill="#13294B" font-family="Arial, sans-serif" font-size="11">Ole Miss</text>
+<text x="336" y="1487.00" fill="#036EB7" font-family="Arial, sans-serif" font-size="11">Middle Tennessee</text>
+<text x="336" y="1531.00" fill="#0021A5" font-family="Arial, sans-serif" font-size="11">Florida</text>
+<text x="336" y="1575.00" fill="#CC092F" font-family="Arial, sans-serif" font-size="11">Arkansas State</text>
+<text x="336" y="1619.00" fill="#33006F" font-family="Arial, sans-serif" font-size="11">Washington</text>
+<text x="336" y="1663.00" fill="#8C1515" font-family="Arial, sans-serif" font-size="11">Stanford</text>
+<text x="336" y="1707.00" fill="#FFC627" font-family="Arial, sans-serif" font-size="11">Arizona State</text>
+<text x="336" y="1751.00" fill="#5D1725" font-family="Arial, sans-serif" font-size="11">Mississippi State</text>
+<text x="336" y="1795.00" fill="#500000" font-family="Arial, sans-serif" font-size="11">Texas A&amp;M</text>
+<text x="336" y="1839.00" fill="#0A254E" font-family="Arial, sans-serif" font-size="11">Liberty</text>
+<text x="336" y="1883.00" fill="#003594" font-family="Arial, sans-serif" font-size="11">Pittsburgh</text>
+<text x="336" y="1927.00" fill="#862633" font-family="Arial, sans-serif" font-size="11">Troy</text>
+<text x="336" y="1971.00" fill="#A80000" font-family="Arial, sans-serif" font-size="11">SMU</text>
+<text x="336" y="2015.00" fill="#A32136" font-family="Arial, sans-serif" font-size="11">Arkansas</text>
+<text x="336" y="2059.00" fill="#5E0A2F" font-family="Arial, sans-serif" font-size="11">Minnesota</text>
+<text x="336" y="2103.00" fill="#154734" font-family="Arial, sans-serif" font-size="11">Baylor</text>
+<text x="336" y="2147.00" fill="#F47423" font-family="Arial, sans-serif" font-size="11">Miami (FL)</text>
+<text x="336" y="2191.00" fill="#111111" font-family="Arial, sans-serif" font-size="11">San Jose State</text>
+<text x="336" y="2235.00" fill="#002B5C" font-family="Arial, sans-serif" font-size="11">Auburn</text>
+<text x="336" y="2279.00" fill="#041E42" font-family="Arial, sans-serif" font-size="11">Georgia Southern</text>
+<text x="336" y="2323.00" fill="#C9001F" font-family="Arial, sans-serif" font-size="11">Louisville</text>
+<text x="336" y="2367.00" fill="#2774AE" font-family="Arial, sans-serif" font-size="11">UCLA</text>
+<text x="336" y="2411.00" fill="#F56600" font-family="Arial, sans-serif" font-size="11">Clemson</text>
+<text x="336" y="2455.00" fill="#FFC72C" font-family="Arial, sans-serif" font-size="11">Southern Miss</text>
+<text x="336" y="2499.00" fill="#BE0000" font-family="Arial, sans-serif" font-size="11">Utah</text>
+<text x="336" y="2543.00" fill="#003595" font-family="Arial, sans-serif" font-size="11">Tulsa</text>
+<text x="336" y="2587.00" fill="#CF0A2C" font-family="Arial, sans-serif" font-size="11">UNLV</text>
+<text x="336" y="2631.00" fill="#0033A0" font-family="Arial, sans-serif" font-size="11">Kentucky</text>
+<text x="336" y="2675.00" fill="#000000" font-family="Arial, sans-serif" font-size="11">Vanderbilt</text>
+<text x="336" y="2719.00" fill="#00205B" font-family="Arial, sans-serif" font-size="11">South Alabama</text>
+<text x="336" y="2763.00" fill="#154734" font-family="Arial, sans-serif" font-size="11">Ohio</text>
+<text x="336" y="2807.00" fill="#CE181E" font-family="Arial, sans-serif" font-size="11">Louisiana</text>
+<text x="336" y="2851.00" fill="#00934B" font-family="Arial, sans-serif" font-size="11">Oregon</text>
+<text x="336" y="2895.00" fill="#CEB888" font-family="Arial, sans-serif" font-size="11">Purdue</text>
+<text x="336" y="2939.00" fill="#000000" font-family="Arial, sans-serif" font-size="11">Army</text>
+<text x="336" y="2983.00" fill="#0B2240" font-family="Arial, sans-serif" font-size="11">Toledo</text>
+<text x="336" y="3027.00" fill="#AE192D" font-family="Arial, sans-serif" font-size="11">Iowa State</text>
+<text x="336" y="3071.00" fill="#00B140" font-family="Arial, sans-serif" font-size="11">Marshall</text>
+<text x="336" y="3115.00" fill="#111111" font-family="Arial, sans-serif" font-size="11">Western Michigan</text>
+<text x="336" y="3159.00" fill="#0F2439" font-family="Arial, sans-serif" font-size="11">Utah State</text>
+<text x="336" y="3203.00" fill="#450084" font-family="Arial, sans-serif" font-size="11">James Madison</text>
+<text x="336" y="3247.00" fill="#1A5632" font-family="Arial, sans-serif" font-size="11">UAB</text>
+<text x="336" y="3291.00" fill="#FDBB30" font-family="Arial, sans-serif" font-size="11">Kennesaw State</text>
+<text x="336" y="3335.00" fill="#782F40" font-family="Arial, sans-serif" font-size="11">Florida State</text>
+<text x="336" y="3379.00" fill="#00225B" font-family="Arial, sans-serif" font-size="11">Navy</text>
+<text x="336" y="3423.00" fill="#000E54" font-family="Arial, sans-serif" font-size="11">Syracuse</text>
+<text x="336" y="3467.00" fill="#CEB888" font-family="Arial, sans-serif" font-size="11">Wake Forest</text>
+<text x="336" y="3511.00" fill="#C41230" font-family="Arial, sans-serif" font-size="11">Miami (OH)</text>
+<text x="336" y="3555.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">Ohio State</text>
+<text x="336" y="3599.00" fill="#FD5000" font-family="Arial, sans-serif" font-size="11">Bowling Green</text>
+<text x="336" y="3643.00" fill="#E31937" font-family="Arial, sans-serif" font-size="11">Nebraska</text>
+<text x="336" y="3687.00" fill="#003087" font-family="Arial, sans-serif" font-size="11">Louisiana Tech</text>
+<text x="336" y="3731.00" fill="#00539B" font-family="Arial, sans-serif" font-size="11">Duke</text>
+<text x="336" y="3775.00" fill="#002664" font-family="Arial, sans-serif" font-size="11">Kent State</text>
+<text x="336" y="3819.00" fill="#461D76" font-family="Arial, sans-serif" font-size="11">LSU</text>
+<text x="336" y="3863.00" fill="#4C0027" font-family="Arial, sans-serif" font-size="11">Central Michigan</text>
+<text x="336" y="3907.00" fill="#DA291C" font-family="Arial, sans-serif" font-size="11">Texas Tech</text>
+<text x="336" y="3951.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">Ball State</text>
+<text x="336" y="3995.00" fill="#005737" font-family="Arial, sans-serif" font-size="11">Hawaii</text>
+<text x="336" y="4039.00" fill="#000000" font-family="Arial, sans-serif" font-size="11">Cincinnati</text>
+<text x="336" y="4083.00" fill="#006747" font-family="Arial, sans-serif" font-size="11">Tulane</text>
+<text x="336" y="4127.00" fill="#005BBB" font-family="Arial, sans-serif" font-size="11">Buffalo</text>
+<text x="336" y="4171.00" fill="#CC0000" font-family="Arial, sans-serif" font-size="11">North Carolina State</text>
+<text x="336" y="4215.00" fill="#CE0E2D" font-family="Arial, sans-serif" font-size="11">Rutgers</text>
+<text x="336" y="4259.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">Georgia</text>
+<text x="336" y="4303.00" fill="#C8102E" font-family="Arial, sans-serif" font-size="11">Northern Illinois</text>
+<text x="336" y="4347.00" fill="#A6192E" font-family="Arial, sans-serif" font-size="11">San Diego State</text>
+<text x="336" y="4391.00" fill="#492F92" font-family="Arial, sans-serif" font-size="11">Northwestern</text>
+<text x="336" y="4435.00" fill="#061440" font-family="Arial, sans-serif" font-size="11">Penn State</text>
+<text x="336" y="4479.00" fill="#CFB87C" font-family="Arial, sans-serif" font-size="11">Colorado</text>
+<text x="336" y="4523.00" fill="#B3A369" font-family="Arial, sans-serif" font-size="11">Georgia Tech</text>
+<text x="336" y="4567.00" fill="#173F35" font-family="Arial, sans-serif" font-size="11">Michigan State</text>
+<text x="336" y="4611.00" fill="#0047BA" font-family="Arial, sans-serif" font-size="11">BYU</text>
+<text x="336" y="4655.00" fill="#003366" font-family="Arial, sans-serif" font-size="11">FAU</text>
+<text x="336" y="4699.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">New Mexico</text>
+<text x="336" y="4743.00" fill="#A00000" font-family="Arial, sans-serif" font-size="11">Wisconsin</text>
+<text x="336" y="4787.00" fill="#9D2235" font-family="Arial, sans-serif" font-size="11">USC</text>
+<text x="336" y="4831.00" fill="#CE1126" font-family="Arial, sans-serif" font-size="11">Maryland</text>
+<text x="336" y="4875.00" fill="#0033A0" font-family="Arial, sans-serif" font-size="11">Boise State</text>
+<text x="336" y="4919.00" fill="#00539F" font-family="Arial, sans-serif" font-size="11">Delaware</text>
+<text x="336" y="4963.00" fill="#062340" font-family="Arial, sans-serif" font-size="11">Notre Dame</text>
+<text x="336" y="5007.00" fill="#7E141B" font-family="Arial, sans-serif" font-size="11">New Mexico State</text>
+<text x="336" y="5051.00" fill="#E13A3E" font-family="Arial, sans-serif" font-size="11">Western Kentucky</text>
+<text x="336" y="5095.00" fill="#004991" font-family="Arial, sans-serif" font-size="11">Memphis</text>
+<text x="336" y="5139.00" fill="#F84C1E" font-family="Arial, sans-serif" font-size="11">Virginia</text>
+<text x="336" y="5183.00" fill="#A41E35" font-family="Arial, sans-serif" font-size="11">Temple</text>
+<text x="336" y="5227.00" fill="#C8102E" font-family="Arial, sans-serif" font-size="11">Houston</text>
+<text x="336" y="5271.00" fill="#000000" font-family="Arial, sans-serif" font-size="11">UCF</text>
+<text x="336" y="5315.00" fill="#990000" font-family="Arial, sans-serif" font-size="11">Oklahoma</text>
+<text x="336" y="5359.00" fill="#8C2232" font-family="Arial, sans-serif" font-size="11">Boston College</text>
+<text x="336" y="5403.00" fill="#0C2340" font-family="Arial, sans-serif" font-size="11">Connecticut</text>
+<text x="336" y="5447.00" fill="#041E42" font-family="Arial, sans-serif" font-size="11">California</text>
+<text x="336" y="5491.00" fill="#4D1979" font-family="Arial, sans-serif" font-size="11">TCU</text>
+<text x="336" y="5535.00" fill="#00205B" font-family="Arial, sans-serif" font-size="11">Rice</text>
+<text x="336" y="5579.00" fill="#582C83" font-family="Arial, sans-serif" font-size="11">East Carolina</text>
+<text x="336" y="5623.00" fill="#5E0009" font-family="Arial, sans-serif" font-size="11">Missouri State</text>
+<text x="476" y="57.00" fill="#970310" font-family="Arial, sans-serif" font-size="11">Indiana</text>
+<text x="476" y="145.00" fill="#73000A" font-family="Arial, sans-serif" font-size="11">South Carolina</text>
+<text x="476" y="233.00" fill="#003768" font-family="Arial, sans-serif" font-size="11">Old Dominion</text>
+<text x="476" y="321.00" fill="#FF8200" font-family="Arial, sans-serif" font-size="11">Tennessee</text>
+<text x="476" y="409.00" fill="#00274C" font-family="Arial, sans-serif" font-size="11">Michigan</text>
+<text x="476" y="497.00" fill="#330A57" font-family="Arial, sans-serif" font-size="11">Kansas State</text>
+<text x="476" y="585.00" fill="#231F20" font-family="Arial, sans-serif" font-size="11">Iowa</text>
+<text x="476" y="673.00" fill="#000000" font-family="Arial, sans-serif" font-size="11">South Florida</text>
+<text x="476" y="761.00" fill="#AF5C37" font-family="Arial, sans-serif" font-size="11">Texas</text>
+<text x="476" y="849.00" fill="#CC0000" font-family="Arial, sans-serif" font-size="11">Jacksonville State</text>
+<text x="476" y="937.00" fill="#FF5F05" font-family="Arial, sans-serif" font-size="11">Illinois</text>
+<text x="476" y="1025.00" fill="#CC0033" font-family="Arial, sans-serif" font-size="11">Arizona</text>
+<text x="476" y="1113.00" fill="#9E1B32" font-family="Arial, sans-serif" font-size="11">Alabama</text>
+<text x="476" y="1201.00" fill="#B1102B" font-family="Arial, sans-serif" font-size="11">Fresno State</text>
+<text x="476" y="1289.00" fill="#068F33" font-family="Arial, sans-serif" font-size="11">North Texas</text>
+<text x="476" y="1377.00" fill="#F1B82D" font-family="Arial, sans-serif" font-size="11">Missouri</text>
+<text x="476" y="1465.00" fill="#13294B" font-family="Arial, sans-serif" font-size="11">Ole Miss</text>
+<text x="476" y="1553.00" fill="#0021A5" font-family="Arial, sans-serif" font-size="11">Florida</text>
+<text x="476" y="1641.00" fill="#33006F" font-family="Arial, sans-serif" font-size="11">Washington</text>
+<text x="476" y="1729.00" fill="#FFC627" font-family="Arial, sans-serif" font-size="11">Arizona State</text>
+<text x="476" y="1817.00" fill="#500000" font-family="Arial, sans-serif" font-size="11">Texas A&amp;M</text>
+<text x="476" y="1905.00" fill="#003594" font-family="Arial, sans-serif" font-size="11">Pittsburgh</text>
+<text x="476" y="1993.00" fill="#A80000" font-family="Arial, sans-serif" font-size="11">SMU</text>
+<text x="476" y="2081.00" fill="#5E0A2F" font-family="Arial, sans-serif" font-size="11">Minnesota</text>
+<text x="476" y="2169.00" fill="#F47423" font-family="Arial, sans-serif" font-size="11">Miami (FL)</text>
+<text x="476" y="2257.00" fill="#002B5C" font-family="Arial, sans-serif" font-size="11">Auburn</text>
+<text x="476" y="2345.00" fill="#C9001F" font-family="Arial, sans-serif" font-size="11">Louisville</text>
+<text x="476" y="2433.00" fill="#F56600" font-family="Arial, sans-serif" font-size="11">Clemson</text>
+<text x="476" y="2521.00" fill="#BE0000" font-family="Arial, sans-serif" font-size="11">Utah</text>
+<text x="476" y="2609.00" fill="#CF0A2C" font-family="Arial, sans-serif" font-size="11">UNLV</text>
+<text x="476" y="2697.00" fill="#000000" font-family="Arial, sans-serif" font-size="11">Vanderbilt</text>
+<text x="476" y="2785.00" fill="#154734" font-family="Arial, sans-serif" font-size="11">Ohio</text>
+<text x="476" y="2873.00" fill="#00934B" font-family="Arial, sans-serif" font-size="11">Oregon</text>
+<text x="476" y="2961.00" fill="#000000" font-family="Arial, sans-serif" font-size="11">Army</text>
+<text x="476" y="3049.00" fill="#AE192D" font-family="Arial, sans-serif" font-size="11">Iowa State</text>
+<text x="476" y="3137.00" fill="#111111" font-family="Arial, sans-serif" font-size="11">Western Michigan</text>
+<text x="476" y="3225.00" fill="#450084" font-family="Arial, sans-serif" font-size="11">James Madison</text>
+<text x="476" y="3313.00" fill="#FDBB30" font-family="Arial, sans-serif" font-size="11">Kennesaw State</text>
+<text x="476" y="3401.00" fill="#00225B" font-family="Arial, sans-serif" font-size="11">Navy</text>
+<text x="476" y="3489.00" fill="#CEB888" font-family="Arial, sans-serif" font-size="11">Wake Forest</text>
+<text x="476" y="3577.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">Ohio State</text>
+<text x="476" y="3665.00" fill="#E31937" font-family="Arial, sans-serif" font-size="11">Nebraska</text>
+<text x="476" y="3753.00" fill="#00539B" font-family="Arial, sans-serif" font-size="11">Duke</text>
+<text x="476" y="3841.00" fill="#461D76" font-family="Arial, sans-serif" font-size="11">LSU</text>
+<text x="476" y="3929.00" fill="#DA291C" font-family="Arial, sans-serif" font-size="11">Texas Tech</text>
+<text x="476" y="4017.00" fill="#005737" font-family="Arial, sans-serif" font-size="11">Hawaii</text>
+<text x="476" y="4105.00" fill="#006747" font-family="Arial, sans-serif" font-size="11">Tulane</text>
+<text x="476" y="4193.00" fill="#CC0000" font-family="Arial, sans-serif" font-size="11">North Carolina State</text>
+<text x="476" y="4281.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">Georgia</text>
+<text x="476" y="4369.00" fill="#A6192E" font-family="Arial, sans-serif" font-size="11">San Diego State</text>
+<text x="476" y="4457.00" fill="#061440" font-family="Arial, sans-serif" font-size="11">Penn State</text>
+<text x="476" y="4545.00" fill="#B3A369" font-family="Arial, sans-serif" font-size="11">Georgia Tech</text>
+<text x="476" y="4633.00" fill="#0047BA" font-family="Arial, sans-serif" font-size="11">BYU</text>
+<text x="476" y="4721.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">New Mexico</text>
+<text x="476" y="4809.00" fill="#9D2235" font-family="Arial, sans-serif" font-size="11">USC</text>
+<text x="476" y="4897.00" fill="#0033A0" font-family="Arial, sans-serif" font-size="11">Boise State</text>
+<text x="476" y="4985.00" fill="#062340" font-family="Arial, sans-serif" font-size="11">Notre Dame</text>
+<text x="476" y="5073.00" fill="#E13A3E" font-family="Arial, sans-serif" font-size="11">Western Kentucky</text>
+<text x="476" y="5161.00" fill="#F84C1E" font-family="Arial, sans-serif" font-size="11">Virginia</text>
+<text x="476" y="5249.00" fill="#C8102E" font-family="Arial, sans-serif" font-size="11">Houston</text>
+<text x="476" y="5337.00" fill="#990000" font-family="Arial, sans-serif" font-size="11">Oklahoma</text>
+<text x="476" y="5425.00" fill="#0C2340" font-family="Arial, sans-serif" font-size="11">Connecticut</text>
+<text x="476" y="5513.00" fill="#4D1979" font-family="Arial, sans-serif" font-size="11">TCU</text>
+<text x="476" y="5601.00" fill="#582C83" font-family="Arial, sans-serif" font-size="11">East Carolina</text>
+<text x="616" y="101.00" fill="#970310" font-family="Arial, sans-serif" font-size="11">Indiana</text>
+<text x="616" y="277.00" fill="#003768" font-family="Arial, sans-serif" font-size="11">Old Dominion</text>
+<text x="616" y="453.00" fill="#00274C" font-family="Arial, sans-serif" font-size="11">Michigan</text>
+<text x="616" y="629.00" fill="#231F20" font-family="Arial, sans-serif" font-size="11">Iowa</text>
+<text x="616" y="805.00" fill="#AF5C37" font-family="Arial, sans-serif" font-size="11">Texas</text>
+<text x="616" y="981.00" fill="#FF5F05" font-family="Arial, sans-serif" font-size="11">Illinois</text>
+<text x="616" y="1157.00" fill="#9E1B32" font-family="Arial, sans-serif" font-size="11">Alabama</text>
+<text x="616" y="1333.00" fill="#068F33" font-family="Arial, sans-serif" font-size="11">North Texas</text>
+<text x="616" y="1509.00" fill="#13294B" font-family="Arial, sans-serif" font-size="11">Ole Miss</text>
+<text x="616" y="1685.00" fill="#33006F" font-family="Arial, sans-serif" font-size="11">Washington</text>
+<text x="616" y="1861.00" fill="#500000" font-family="Arial, sans-serif" font-size="11">Texas A&amp;M</text>
+<text x="616" y="2037.00" fill="#A80000" font-family="Arial, sans-serif" font-size="11">SMU</text>
+<text x="616" y="2213.00" fill="#F47423" font-family="Arial, sans-serif" font-size="11">Miami (FL)</text>
+<text x="616" y="2389.00" fill="#C9001F" font-family="Arial, sans-serif" font-size="11">Louisville</text>
+<text x="616" y="2565.00" fill="#BE0000" font-family="Arial, sans-serif" font-size="11">Utah</text>
+<text x="616" y="2741.00" fill="#000000" font-family="Arial, sans-serif" font-size="11">Vanderbilt</text>
+<text x="616" y="2917.00" fill="#00934B" font-family="Arial, sans-serif" font-size="11">Oregon</text>
+<text x="616" y="3093.00" fill="#AE192D" font-family="Arial, sans-serif" font-size="11">Iowa State</text>
+<text x="616" y="3269.00" fill="#450084" font-family="Arial, sans-serif" font-size="11">James Madison</text>
+<text x="616" y="3445.00" fill="#00225B" font-family="Arial, sans-serif" font-size="11">Navy</text>
+<text x="616" y="3621.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">Ohio State</text>
+<text x="616" y="3797.00" fill="#00539B" font-family="Arial, sans-serif" font-size="11">Duke</text>
+<text x="616" y="3973.00" fill="#DA291C" font-family="Arial, sans-serif" font-size="11">Texas Tech</text>
+<text x="616" y="4149.00" fill="#006747" font-family="Arial, sans-serif" font-size="11">Tulane</text>
+<text x="616" y="4325.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">Georgia</text>
+<text x="616" y="4501.00" fill="#061440" font-family="Arial, sans-serif" font-size="11">Penn State</text>
+<text x="616" y="4677.00" fill="#0047BA" font-family="Arial, sans-serif" font-size="11">BYU</text>
+<text x="616" y="4853.00" fill="#9D2235" font-family="Arial, sans-serif" font-size="11">USC</text>
+<text x="616" y="5029.00" fill="#062340" font-family="Arial, sans-serif" font-size="11">Notre Dame</text>
+<text x="616" y="5205.00" fill="#F84C1E" font-family="Arial, sans-serif" font-size="11">Virginia</text>
+<text x="616" y="5381.00" fill="#990000" font-family="Arial, sans-serif" font-size="11">Oklahoma</text>
+<text x="616" y="5557.00" fill="#4D1979" font-family="Arial, sans-serif" font-size="11">TCU</text>
+<text x="756" y="189.00" fill="#970310" font-family="Arial, sans-serif" font-size="11">Indiana</text>
+<text x="756" y="541.00" fill="#00274C" font-family="Arial, sans-serif" font-size="11">Michigan</text>
+<text x="756" y="893.00" fill="#AF5C37" font-family="Arial, sans-serif" font-size="11">Texas</text>
+<text x="756" y="1245.00" fill="#9E1B32" font-family="Arial, sans-serif" font-size="11">Alabama</text>
+<text x="756" y="1597.00" fill="#13294B" font-family="Arial, sans-serif" font-size="11">Ole Miss</text>
+<text x="756" y="1949.00" fill="#500000" font-family="Arial, sans-serif" font-size="11">Texas A&amp;M</text>
+<text x="756" y="2301.00" fill="#F47423" font-family="Arial, sans-serif" font-size="11">Miami (FL)</text>
+<text x="756" y="2653.00" fill="#BE0000" font-family="Arial, sans-serif" font-size="11">Utah</text>
+<text x="756" y="3005.00" fill="#00934B" font-family="Arial, sans-serif" font-size="11">Oregon</text>
+<text x="756" y="3357.00" fill="#450084" font-family="Arial, sans-serif" font-size="11">James Madison</text>
+<text x="756" y="3709.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">Ohio State</text>
+<text x="756" y="4061.00" fill="#DA291C" font-family="Arial, sans-serif" font-size="11">Texas Tech</text>
+<text x="756" y="4413.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">Georgia</text>
+<text x="756" y="4765.00" fill="#0047BA" font-family="Arial, sans-serif" font-size="11">BYU</text>
+<text x="756" y="5117.00" fill="#062340" font-family="Arial, sans-serif" font-size="11">Notre Dame</text>
+<text x="756" y="5469.00" fill="#990000" font-family="Arial, sans-serif" font-size="11">Oklahoma</text>
+<text x="896" y="365.00" fill="#970310" font-family="Arial, sans-serif" font-size="11">Indiana</text>
+<text x="896" y="1069.00" fill="#AF5C37" font-family="Arial, sans-serif" font-size="11">Texas</text>
+<text x="896" y="1773.00" fill="#13294B" font-family="Arial, sans-serif" font-size="11">Ole Miss</text>
+<text x="896" y="2477.00" fill="#F47423" font-family="Arial, sans-serif" font-size="11">Miami (FL)</text>
+<text x="896" y="3181.00" fill="#00934B" font-family="Arial, sans-serif" font-size="11">Oregon</text>
+<text x="896" y="3885.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">Ohio State</text>
+<text x="896" y="4589.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">Georgia</text>
+<text x="896" y="5293.00" fill="#062340" font-family="Arial, sans-serif" font-size="11">Notre Dame</text>
+<text x="1036" y="717.00" fill="#970310" font-family="Arial, sans-serif" font-size="11">Indiana</text>
+<text x="1036" y="2125.00" fill="#13294B" font-family="Arial, sans-serif" font-size="11">Ole Miss</text>
+<text x="1036" y="3533.00" fill="#00934B" font-family="Arial, sans-serif" font-size="11">Oregon</text>
+<text x="1036" y="4941.00" fill="#BA0C2F" font-family="Arial, sans-serif" font-size="11">Georgia</text>
+<text x="1176" y="1421.00" fill="#970310" font-family="Arial, sans-serif" font-size="11">Indiana</text>
+<text x="1176" y="4237.00" fill="#00934B" font-family="Arial, sans-serif" font-size="11">Oregon</text>
+<text x="1316" y="2829.00" fill="#970310" font-family="Arial, sans-serif" font-size="11">Indiana</text>
 </g>
 </svg>

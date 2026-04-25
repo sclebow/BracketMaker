@@ -237,10 +237,35 @@ def print_rankings(teams: list[TeamRating]) -> None:
 
 
 def build_bracket(team_names: list[str]) -> Bracket:
-    print("\n=== BracketMaker Viewer Output ===")
-    bracket = Bracket(team_names)
-    bracket.show()
-    return bracket
+    return Bracket(team_names)
+
+
+def _is_bye(team_name: str, bracket: Bracket) -> bool:
+    return team_name == ("-" * bracket.max)
+
+
+def _pick_higher_seed(team_a: str, team_b: str, seed_by_team: dict[str, int], bracket: Bracket) -> str:
+    if _is_bye(team_a, bracket) and _is_bye(team_b, bracket):
+        return team_a
+    if _is_bye(team_a, bracket):
+        return team_b
+    if _is_bye(team_b, bracket):
+        return team_a
+
+    seed_a = seed_by_team.get(team_a, 10**9)
+    seed_b = seed_by_team.get(team_b, 10**9)
+    return team_a if seed_a <= seed_b else team_b
+
+
+def auto_fill_bracket_higher_seed_wins(bracket: Bracket, seed_by_team: dict[str, int]) -> None:
+    for round_index in range(1, len(bracket.rounds)):
+        previous_round = bracket.rounds[round_index - 1]
+        current_round = bracket.rounds[round_index]
+        for matchup_index in range(len(current_round)):
+            team_a = previous_round[2 * matchup_index]
+            team_b = previous_round[(2 * matchup_index) + 1]
+            winner = _pick_higher_seed(team_a, team_b, seed_by_team, bracket)
+            current_round[matchup_index] = winner
 
 
 def _escape_xml(text: str) -> str:
@@ -254,8 +279,7 @@ def _escape_xml(text: str) -> str:
 
 
 def save_bracket_svg(bracket: Bracket, output_path: str, team_colors: dict[str, str] | None = None) -> None:
-    first_round = bracket.rounds[0]
-    slot_count = len(first_round)
+    slot_count = len(bracket.rounds[0])
     round_count = len(bracket.rounds)
 
     x_margin = 20
@@ -272,14 +296,24 @@ def save_bracket_svg(bracket: Bracket, output_path: str, team_colors: dict[str, 
     lines: list[str] = []
     texts: list[str] = []
 
-    for idx, team in enumerate(first_round):
-        team_text = team if team.strip("-") else "BYE"
-        text_y = slot_y[idx] + 4
-        text_color = "#777777" if team_text == "BYE" else (team_colors or {}).get(team_text, "#111111")
-        texts.append(
-            f'<text x="{x_margin}" y="{text_y}" fill="{text_color}" '
-            f'font-family="Arial, sans-serif" font-size="11">{_escape_xml(team_text)}</text>'
-        )
+    for round_idx, teams in enumerate(bracket.rounds):
+        if round_idx == 0:
+            text_x = x_margin
+        else:
+            text_x = x_margin + label_width + (round_idx * round_spacing) + 6
+
+        group_size = 2**round_idx
+        for idx, team in enumerate(teams):
+            team_text = "BYE" if _is_bye(team, bracket) else team
+            start = idx * group_size
+            text_y = (sum(slot_y[start : start + group_size]) / group_size) + 4
+            text_color = (
+                "#777777" if team_text == "BYE" else (team_colors or {}).get(team_text, "#111111")
+            )
+            texts.append(
+                f'<text x="{text_x}" y="{text_y:.2f}" fill="{text_color}" '
+                f'font-family="Arial, sans-serif" font-size="11">{_escape_xml(team_text)}</text>'
+            )
 
     for round_idx in range(round_count - 1):
         group_size = 2 ** round_idx
@@ -390,7 +424,13 @@ def main() -> int:
         )
 
     print_rankings(ranked)
+    seed_by_team = {team.name: seed for seed, team in enumerate(ranked, start=1)}
     bracket = build_bracket([t.name for t in ranked])
+    auto_fill_bracket_higher_seed_wins(bracket, seed_by_team)
+
+    print("\n=== BracketMaker Viewer Output (Higher Seed Always Wins) ===")
+    bracket.show()
+
     if args.svg_output:
         team_colors: dict[str, str] = {}
         try:
