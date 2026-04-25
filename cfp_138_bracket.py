@@ -11,6 +11,7 @@ This script:
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sys
 from dataclasses import dataclass
@@ -27,6 +28,10 @@ except ImportError as exc:  # pragma: no cover - environment/package issue
     ) from exc
 
 ELO_URL_TEMPLATE = "https://www.warrennolan.com/fbs/{season}/elo"
+ESPN_FBS_TEAMS_TEMPLATE = (
+    "https://sports.core.api.espn.com/v2/sports/football/leagues/college-football/"
+    "seasons/{season}/types/2/groups/80/teams?limit=500"
+)
 TARGET_TEAM_COUNT = 138
 # If the live source has fewer than 138 teams, use these additions as the final seeds.
 DEFAULT_SUPPLEMENT_TEAMS = [
@@ -39,6 +44,19 @@ DEFAULT_SUPPLEMENT_TEAMS = [
 class TeamRating:
     name: str
     rating: float
+
+
+TEAM_NAME_ALIASES = {
+    "miami (fl)": "Miami",
+    "connecticut": "UConn",
+    "umass": "Massachusetts",
+    "appalachian state": "App State",
+    "sam houston state": "Sam Houston",
+    "north carolina state": "NC State",
+    "san jose state": "San Jose St",
+    "western michigan": "Western Mich",
+    "missouri state": "Missouri St",
+}
 
 
 def fetch_html(url: str) -> str:
@@ -54,6 +72,88 @@ def fetch_html(url: str) -> str:
     )
     with urlopen(request, timeout=30) as response:
         return response.read().decode("utf-8", errors="replace")
+
+
+def fetch_json(url: str) -> dict:
+    request = Request(
+        url,
+        headers={
+            "User-Agent": (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) "
+                "Chrome/124.0 Safari/537.36"
+            )
+        },
+    )
+    with urlopen(request, timeout=30) as response:
+        return json.loads(response.read().decode("utf-8", errors="replace"))
+
+
+def normalize_team_name(name: str) -> str:
+    lowered = name.lower().strip()
+    lowered = lowered.replace("&", "and")
+    lowered = lowered.replace("(", " ").replace(")", " ")
+    return re.sub(r"[^a-z0-9]+", "", lowered)
+
+
+def format_hex_color(value: str | None) -> str | None:
+    if not value:
+        return None
+    raw = value.strip().lstrip("#")
+    if not re.fullmatch(r"[0-9a-fA-F]{6}", raw):
+        return None
+    return f"#{raw.upper()}"
+
+
+def is_too_light(color: str) -> bool:
+    red = int(color[1:3], 16)
+    green = int(color[3:5], 16)
+    blue = int(color[5:7], 16)
+    # Relative luminance approximation for readability on white background.
+    luminance = (0.2126 * red) + (0.7152 * green) + (0.0722 * blue)
+    return luminance > 205
+
+
+def fetch_school_colors(season: int) -> dict[str, str]:
+    index_url = ESPN_FBS_TEAMS_TEMPLATE.format(season=season)
+    index_payload = fetch_json(index_url)
+    items = index_payload.get("items", [])
+
+    colors_by_name: dict[str, str] = {}
+    for item in items:
+        ref = item.get("$ref")
+        if not ref:
+            continue
+        team_url = ref.replace("http://", "https://")
+        team_payload = fetch_json(team_url)
+
+        primary = format_hex_color(team_payload.get("color"))
+        alternate = format_hex_color(team_payload.get("alternateColor"))
+        chosen = primary or alternate
+        if not chosen:
+            continue
+        if is_too_light(chosen) and alternate and not is_too_light(alternate):
+            chosen = alternate
+
+        for field in (
+            "displayName",
+            "shortDisplayName",
+            "location",
+            "name",
+            "abbreviation",
+        ):
+            value = team_payload.get(field)
+            if not value:
+                continue
+            colors_by_name[normalize_team_name(str(value))] = chosen
+
+    return colors_by_name
+
+
+def resolve_team_color(team_name: str, colors_by_name: dict[str, str]) -> str:
+    aliased = TEAM_NAME_ALIASES.get(team_name.lower(), team_name)
+    normalized = normalize_team_name(aliased)
+    return colors_by_name.get(normalized, "#111111")
 
 
 def parse_warren_nolan_elo(html: str) -> list[TeamRating]:
@@ -136,7 +236,7 @@ def print_rankings(teams: list[TeamRating]) -> None:
         print(f"{idx:>3}. {team.name:<28} {team.rating:>7.1f}")
 
 
-def build_bracket(team_names: list[str]) -> None:
+def build_bracket(team_names: list[str]) -> Bracket:
     print("\n=== BracketMaker Viewer Output ===")
     bracket = Bracket(team_names)
     bracket.show()
@@ -153,7 +253,7 @@ def _escape_xml(text: str) -> str:
     )
 
 
-def save_bracket_svg(bracket: Bracket, output_path: str) -> None:
+def save_bracket_svg(bracket: Bracket, output_path: str, team_colors: dict[str, str] | None = None) -> None:
     first_round = bracket.rounds[0]
     slot_count = len(first_round)
     round_count = len(bracket.rounds)
@@ -175,8 +275,9 @@ def save_bracket_svg(bracket: Bracket, output_path: str) -> None:
     for idx, team in enumerate(first_round):
         team_text = team if team.strip("-") else "BYE"
         text_y = slot_y[idx] + 4
+        text_color = "#777777" if team_text == "BYE" else (team_colors or {}).get(team_text, "#111111")
         texts.append(
-            f'<text x="{x_margin}" y="{text_y}" fill="#111" '
+            f'<text x="{x_margin}" y="{text_y}" fill="{text_color}" '
             f'font-family="Arial, sans-serif" font-size="11">{_escape_xml(team_text)}</text>'
         )
 
@@ -291,7 +392,19 @@ def main() -> int:
     print_rankings(ranked)
     bracket = build_bracket([t.name for t in ranked])
     if args.svg_output:
-        save_bracket_svg(bracket, args.svg_output)
+        team_colors: dict[str, str] = {}
+        try:
+            colors_by_name = fetch_school_colors(args.season)
+            team_colors = {
+                team.name: resolve_team_color(team.name, colors_by_name) for team in ranked
+            }
+        except URLError as exc:
+            print(
+                f"\nWarning: Could not fetch school colors ({exc}). SVG will use default text color.",
+                file=sys.stderr,
+            )
+
+        save_bracket_svg(bracket, args.svg_output, team_colors=team_colors)
         print(f"\nSaved SVG bracket to: {args.svg_output}")
     return 0
 
