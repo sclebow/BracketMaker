@@ -294,6 +294,7 @@ def save_bracket_svg(bracket: Bracket, output_path: str, team_colors: dict[str, 
 
     slot_y = [y_margin + (idx * slot_spacing) for idx in range(slot_count)]
     lines: list[str] = []
+    text_backgrounds: list[str] = []
     texts: list[str] = []
 
     for round_idx, teams in enumerate(bracket.rounds):
@@ -310,6 +311,18 @@ def save_bracket_svg(bracket: Bracket, output_path: str, team_colors: dict[str, 
             text_color = (
                 "#777777" if team_text == "BYE" else (team_colors or {}).get(team_text, "#111111")
             )
+
+            # Draw an opaque white backing box behind each label for readability.
+            text_width = max(18, len(team_text) * 6.2)
+            rect_x = text_x - 2
+            rect_y = text_y - 11
+            rect_w = text_width + 4
+            rect_h = 14
+            text_backgrounds.append(
+                f'<rect x="{rect_x:.2f}" y="{rect_y:.2f}" width="{rect_w:.2f}" '
+                f'height="{rect_h:.2f}" fill="#FFFFFF" stroke="none" />'
+            )
+
             texts.append(
                 f'<text x="{text_x}" y="{text_y:.2f}" fill="{text_color}" '
                 f'font-family="Arial, sans-serif" font-size="11">{_escape_xml(team_text)}</text>'
@@ -339,6 +352,9 @@ def save_bracket_svg(bracket: Bracket, output_path: str, team_colors: dict[str, 
         '<rect x="0" y="0" width="100%" height="100%" fill="white"/>',
         '<g stroke="#222" stroke-width="1" fill="none">',
         *lines,
+        '</g>',
+        '<g>',
+        *text_backgrounds,
         '</g>',
         '<g>',
         *texts,
