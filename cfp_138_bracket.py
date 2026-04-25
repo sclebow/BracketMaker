@@ -140,6 +140,79 @@ def build_bracket(team_names: list[str]) -> None:
     print("\n=== BracketMaker Viewer Output ===")
     bracket = Bracket(team_names)
     bracket.show()
+    return bracket
+
+
+def _escape_xml(text: str) -> str:
+    return (
+        text.replace("&", "&amp;")
+        .replace("<", "&lt;")
+        .replace(">", "&gt;")
+        .replace('"', "&quot;")
+        .replace("'", "&apos;")
+    )
+
+
+def save_bracket_svg(bracket: Bracket, output_path: str) -> None:
+    first_round = bracket.rounds[0]
+    slot_count = len(first_round)
+    round_count = len(bracket.rounds)
+
+    x_margin = 20
+    y_margin = 20
+    label_width = 170
+    round_spacing = 140
+    slot_spacing = 22
+    branch_len = 18
+
+    width = x_margin + label_width + (round_count * round_spacing) + 80
+    height = y_margin * 2 + max(1, slot_count - 1) * slot_spacing + 30
+
+    slot_y = [y_margin + (idx * slot_spacing) for idx in range(slot_count)]
+    lines: list[str] = []
+    texts: list[str] = []
+
+    for idx, team in enumerate(first_round):
+        team_text = team if team.strip("-") else "BYE"
+        text_y = slot_y[idx] + 4
+        texts.append(
+            f'<text x="{x_margin}" y="{text_y}" fill="#111" '
+            f'font-family="Arial, sans-serif" font-size="11">{_escape_xml(team_text)}</text>'
+        )
+
+    for round_idx in range(round_count - 1):
+        group_size = 2 ** round_idx
+        match_count = slot_count // (2 ** (round_idx + 1))
+        x0 = x_margin + label_width + round_idx * round_spacing
+        x_mid = x0 + branch_len
+        x_next = x_margin + label_width + (round_idx + 1) * round_spacing
+
+        for match_idx in range(match_count):
+            start = match_idx * 2 * group_size
+            y1 = sum(slot_y[start : start + group_size]) / group_size
+            y2 = sum(slot_y[start + group_size : start + (2 * group_size)]) / group_size
+            yw = (y1 + y2) / 2
+
+            lines.append(f'<line x1="{x0}" y1="{y1:.2f}" x2="{x_mid}" y2="{y1:.2f}" />')
+            lines.append(f'<line x1="{x0}" y1="{y2:.2f}" x2="{x_mid}" y2="{y2:.2f}" />')
+            lines.append(f'<line x1="{x_mid}" y1="{y1:.2f}" x2="{x_mid}" y2="{y2:.2f}" />')
+            lines.append(f'<line x1="{x_mid}" y1="{yw:.2f}" x2="{x_next}" y2="{yw:.2f}" />')
+
+    svg = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
+        '<rect x="0" y="0" width="100%" height="100%" fill="white"/>',
+        '<g stroke="#222" stroke-width="1" fill="none">',
+        *lines,
+        '</g>',
+        '<g>',
+        *texts,
+        '</g>',
+        '</svg>',
+    ]
+
+    with open(output_path, "w", encoding="utf-8") as file:
+        file.write("\n".join(svg))
 
 
 def parse_args() -> argparse.Namespace:
@@ -166,6 +239,11 @@ def parse_args() -> argparse.Namespace:
             "Extra teams to append if the live source has fewer than target count. "
             "Default: Sacramento State Tarleton State"
         ),
+    )
+    parser.add_argument(
+        "--svg-output",
+        default=None,
+        help="Optional output path to save bracket as SVG.",
     )
     return parser.parse_args()
 
@@ -211,7 +289,10 @@ def main() -> int:
         )
 
     print_rankings(ranked)
-    build_bracket([t.name for t in ranked])
+    bracket = build_bracket([t.name for t in ranked])
+    if args.svg_output:
+        save_bracket_svg(bracket, args.svg_output)
+        print(f"\nSaved SVG bracket to: {args.svg_output}")
     return 0
 
 
